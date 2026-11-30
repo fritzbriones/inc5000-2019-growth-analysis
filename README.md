@@ -1,5 +1,7 @@
 # Inc. 5000 (2019): Where Are America's Fastest-Growing Companies?
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 A Python and Jupyter analysis of all **5,012 companies** on the 2019 Inc. 5000 list (the fastest-growing private U.S. companies, ranked by revenue growth from 2015 to 2018), with a closer look at the **Top 1,000**.
 
 📓 **[Open the notebook](notebooks/inc5000_2019_analysis.ipynb)**. It runs top to bottom, and GitHub displays it with every chart and table.
